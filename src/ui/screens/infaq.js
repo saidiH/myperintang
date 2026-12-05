@@ -35,7 +35,7 @@ export function renderInfaq(app) {
               MALAYSIA NATIONAL QR &mdash; PLACEHOLDER
             </div>
           ` : `
-            <img src="/assets/duitnow-qr.png" alt="DuitNow QR" style="width:220px;display:block;margin:0 auto;" />
+            <img src="assets/duitnow-qr.png" alt="DuitNow QR" style="width:220px;display:block;margin:0 auto;" />
           `}
         </div>
         <div class="chip chip--on-card" style="margin-top:4px;">Asset: MAE / DuitNow QR Standard</div>
