@@ -13,3 +13,4 @@ Thumbs.db
 # Temporary
 *.log
 .vite/
+t1.tmp.js
