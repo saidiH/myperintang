@@ -1,0 +1,15 @@
+# Node / build
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary
+*.log
+.vite/
