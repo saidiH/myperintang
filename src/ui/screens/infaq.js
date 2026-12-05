@@ -3,9 +3,10 @@
 // Content mirrors the reference: DuitNow QR support card, fund-raising
 // objectives, user feedback. Project-specific names replace the reference's.
 import { navigate } from "../../router.js";
+import duitnowQrUrl from "../../assets/duitnow-qr.png";
 
-// Real DuitNow QR asset (public/assets/duitnow-qr.png), supplied by the
-// Project Owner. Set QR_PLACEHOLDER back to true only if the asset is missing.
+// The real DuitNow QR is bundled through Vite's asset pipeline (hashed URL,
+// correct in dev and production regardless of page path).
 const QR_PLACEHOLDER = false;
 
 export function renderInfaq(app) {
@@ -35,7 +36,7 @@ export function renderInfaq(app) {
               MALAYSIA NATIONAL QR &mdash; PLACEHOLDER
             </div>
           ` : `
-            <img src="assets/duitnow-qr.png" alt="DuitNow QR" style="width:220px;display:block;margin:0 auto;" />
+            <img src="${duitnowQrUrl}" alt="DuitNow QR" style="width:220px;display:block;margin:0 auto;" />
           `}
         </div>
         <div class="chip chip--on-card" style="margin-top:4px;">Asset: MAE / DuitNow QR Standard</div>
