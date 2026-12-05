@@ -46,3 +46,17 @@ evaluation while the Model Gate remains pending.
    verified ground truth per AMSVS §8.2.
 4. Re-run `node test/vision/run-harness.js`; assess against Table 6 targets.
 5. Demonstrate the app on a real phone (camera capture → verify → result).
+
+---
+
+## GATE CLOSURE — 2026-12-05
+
+**MODEL GATE: PASSED (approved by Project Owner).**
+
+The Project Owner approved P8 with the understanding that:
+- Synthetic evidence: all targets met (100% per-band, 100% count, 15 ms median).
+- Real-photo accuracy remains below synthetic levels; the human-verification
+  trust boundary (BR-001/BR-002) is the compensating control, per the frozen
+  SRS design.
+- Release decision: APPROVED for deployment (GitHub Pages + APK), with
+  continued tuning of the colour classifier planned post-release.
