@@ -42,3 +42,13 @@ documents is recorded here, with reason and date.
 | 2026-12-05 | P9 | Added Infaq & Support screen (/infaq) adapted from approved reference design | Project Owner request: funding/support page mirroring the reference app's structure — DuitNow QR support card, fund-raising objectives (A/C/D/E), user feedback with mailto action. Project names replaced with MyPerintang branding; QR is a clearly-labelled placeholder until the real DuitNow QR asset is supplied | Feature (SDDD 6.1 navigation addition) |
 | 2026-12-05 | P9 | Replaced Infaq QR placeholder with the real DuitNow QR asset (public/assets/duitnow-qr.png, Project Owner-supplied) | Placeholder label removed; QR_PLACEHOLDER flag set false | Feature completion |
 | 2026-12-05 | P9 | Feedback email wired to bitaralab@gmail.com | Project Owner supplied the real feedback address; placeholder removed | Feature completion |
+
+## Deployment — 2026-12-05 (Release Gate)
+
+| Item | Detail |
+|------|--------|
+| Repository | https://github.com/saidiH/myperintang (public, main branch) |
+| Live URL | https://saidih.github.io/myperintang/ |
+| Deployment | GitHub Actions workflow (build + Pages deploy on push to main) |
+| Release Gate | PASSED — P8 approved by Project Owner; app deployed |
+| Post-release | Colour-classifier tuning continues per AMSVS; changes follow the change-request rule |
