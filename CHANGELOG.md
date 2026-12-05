@@ -52,3 +52,5 @@ documents is recorded here, with reason and date.
 | Deployment | GitHub Actions workflow (build + Pages deploy on push to main) |
 | Release Gate | PASSED — P8 approved by Project Owner; app deployed |
 | Post-release | Colour-classifier tuning continues per AMSVS; changes follow the change-request rule |
+| 2026-12-05 | Release | QR rendering confirmed working by Project Owner on dev environment; Vite asset-pipeline approach validated | Field verification | Gate evidence |
+| 2026-12-05 | Release | APK build DEFERRED by Project Owner until all improvements complete | Decision recorded: PWA-style deployment (GitHub Pages) is the current delivery channel; true APK (TWA wrapper) planned post-improvements | Project decision |
